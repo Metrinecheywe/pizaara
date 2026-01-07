@@ -1,0 +1,291 @@
+.body{
+    border:box;
+    margin:auto;
+    padding: 0%;
+}
+
+.nav{
+    display:flex;
+    background-color: rgb(207, 202, 202);
+    justify-content:space-between ;
+    align-items: center;
+
+
+}
+.nav ul{
+    display:flex;
+    align-content: center ;
+    gap:2em;
+    list-style: none;
+}
+.nav hover{
+    background-color: orange;
+    color:white;
+    padding:10px
+}
+.hero{
+    display:flex;
+    width: 15px;
+}
+
+.choose{
+    display:flex;
+}
+.choose h2{
+    font-weight:bold;
+    font-size: 80px;
+}
+.highlight1{
+    color:darkorange
+}
+.pizza{
+    display:flex
+}
+
+.varieties{
+    display: flex;
+    gap:2em
+}
+.varieties img{
+      background-color: black;
+    border-radius: 50%;
+    width: 30px;
+}
+/* .pizza{
+    background-color: grey;
+} */
+.rest{
+    border: 2px solid grey;
+    padding:20px;
+    background-color:rgb(238, 235, 235) ;
+    border-radius: 10px;
+
+}
+.p2{
+    border: 2px solid rgb(241, 230, 230);
+    padding:20px;
+    background-color:rgb(238, 235, 235) ;
+    border-radius: 10px;
+
+}
+.p3{
+    border: 2px solid grey;
+    padding:20px;
+    background-color:rgb(238, 235, 235) ;
+    border-radius: 10px;
+}
+.types{
+    display:flex;
+    }
+    .types img{
+        width: 15%;
+        padding: 10px;
+    }
+    .new{
+        display:flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 50px;
+    }
+  
+    
+    .new p{
+        font-weight: bold;
+        font-size: 50px;
+    }
+    .menu ul{
+        display:flex;
+        list-style: none;
+        font-weight: bold;
+        font-size: 30px;
+        gap:2em;
+        padding: 20px;
+        border-bottom: 2px solid grey;
+    }
+    .cheese{
+        display: flex;
+        gap:2em;
+        margin:100 0 100 0;
+        justify-content:space-around;
+        align-items: center;
+    
+    }
+
+    .cheese button{
+        background-color: black;
+       color:white;
+        padding:10px 15px;
+        margin-bottom:-80px;
+       
+    }
+
+    .cheese button :hover{
+        background-color: #0056b3;
+    }
+    .cheese>div{
+        border-radius: 10px;
+        text-align:center;
+      
+    }
+    .pizza-item{
+         background-color: rgb(240, 241, 245);
+        border-radius: 10px;
+        padding:50px
+    
+        
+    }
+    .pizza1{
+    
+        margin-top: -100px; 
+        width: 200px;
+        height: 200px;
+    }
+
+    .pizza1 img{
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        
+    }    
+    .why-us{
+        display:flex;
+
+    }
+    .top h2{
+        font-size: bold;
+        font-size:40px;
+
+    }
+    .best{
+        padding-left: 50px;
+    }
+
+
+    .best img{
+        background-color: black;
+        color:white;
+        border-radius:50% ;
+        width: 40px;
+        padding: 20px;
+        margin-left: 15px;
+
+    }
+    .fresh{
+        background-color: rgb(236, 243, 247);
+        padding: 30px;
+    }
+    .fresh>div{
+        display:flex;
+        gap:1em;
+        align-items: center;
+        background-color: rgb(247, 244, 244);
+         border-radius: 20px;
+         margin-bottom: 30px;
+    }
+
+
+    .help{
+        display:flex;
+        flex-direction:column;
+        align-items: center;
+        padding-top: 50px;
+    }
+    .help h2{
+        font-size:50px
+    }
+    .info{
+         display:flex;
+         justify-content: space-around;
+         margin-bottom:20px
+    }
+
+    .info>div{
+
+        background-color: lightblue;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    
+    .info-icon{
+         width: 50px;
+        height: 50px;
+        margin-top: -40px; 
+        align-items: center;
+         background-color: lightblue;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        
+
+    }
+
+    .info-icon img{
+        width: 30px;
+       
+
+    }
+
+
+    .links{
+        display:flex;
+        background-color: black;
+        color:white;
+        padding: 20px;
+        justify-content: space-between;
+        
+        
+    
+    }
+    .links>div{
+        flex:1;
+    }
+    .links1{
+        
+        margin: 50px;
+    }
+    .icon img{
+        width: 25px;
+    }
+    .links1 ul:hover{
+      color:gold
+    }
+    .links ul{
+
+        list-style: none;
+        justify-content: space-between;
+        padding:20px;
+        line-height: 2.5;
+        font-size: 20px;
+    }
+    
+    .newsletter{
+padding: 50px;
+    }
+    
+    .newsletter p{
+        font-size: 20px;
+    }
+    .newsletter input{
+        padding: 10px;
+        border-radius: 5px 0 0 5px;
+        width: 200px;
+        
+    }
+    .newsletter button{
+        background-color: gold;
+        border-radius: 0 5px 5px 0;
+        padding: 10px;
+        cursor:pointer
+    }
+    .chicken{
+        margin-top:-20px
+    }
+    .shrimp{
+        margin-bottom: -40px;
+        display:block;
+        justify-content: center;
+    }
